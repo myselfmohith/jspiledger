@@ -1,0 +1,7 @@
+TID,AMOUNT,RECEIVER_ID,PAYER_ID,REMARKS
+1000,3812.79,1076,1095,Out of window
+1004,4047.3400,1035,1076,In window
+1005,4786,1035,1076,Mis match of amount
+1006,1720.43,1003,1095,Payer and receiver jumbled
+1186,3932.78,1066,1061,Out of window
+1909,897.90,1066,1061,Not found in ledger
